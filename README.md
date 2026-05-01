@@ -29,7 +29,7 @@ The script writes PNG charts to the `outputs/` folder.
 
 ## Charts
 
-Below are the 7 charts produced by the analysis. If you want them visible on GitHub, either commit a sample image into the repo (remove from `.gitignore`) or upload them to the repository's release/assets.
+Below are the 7 charts produced by the analysis. The PNG files are committed in the repo so these image links render directly on GitHub.
 
 - **Average PnL by Market Sentiment**
 
@@ -60,8 +60,8 @@ Below are the 7 charts produced by the analysis. If you want them visible on Git
 ![Monthly Trend](outputs/chart7_monthly_trend.png)
 
 ## Notes
-- The `outputs/` folder is included in `.gitignore` by default to avoid committing generated artifacts.
-- If you'd like me to include one or more example charts in the repo for display, tell me which ones and I'll add them (or show how to remove them from `.gitignore`).
+- The `outputs/` folder is still included in `.gitignore` so future regenerated files stay out of version control.
+- The chart PNGs linked above are committed specifically so the README renders them on GitHub.
 
 ---
 
