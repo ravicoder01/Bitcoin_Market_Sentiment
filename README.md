@@ -65,4 +65,4 @@ Below are the 7 charts produced by the analysis. The PNG files are committed in 
 
 ---
 
-Created by you — run the script to regenerate charts locally.
+Created by Ravi Raj.
