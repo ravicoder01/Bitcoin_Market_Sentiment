@@ -1,0 +1,13 @@
+# Ignore generated outputs and Python artifacts
+outputs/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+.env
+venv/
+.env*
+.idea/
+.vscode/
+.DS_Store
